@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Media-AI.">
+  <title>Media-AI Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f1e8;
+      --card: #fffdf8;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #e5dccf;
+      --accent: #1d6b57;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      min-height: 100%;
+      background-color: var(--bg);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "SF Pro Text", "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      position: relative;
+    }
+
+    .background-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at top left, rgba(29, 107, 87, 0.08), transparent 32%),
+        linear-gradient(180deg, #f8f4ec 0%, var(--bg) 100%);
+      background-color: var(--bg);
+    }
+
+    .page {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 72px;
+    }
+
+    .hero { margin-bottom: 24px; }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 10px;
+      border: 1px solid rgba(29, 107, 87, 0.18);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(255, 255, 255, 0.7);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.1;
+    }
+
+    .updated {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .card {
+      background: rgba(255, 253, 248, 0.92);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 20px 60px rgba(68, 57, 38, 0.08);
+      backdrop-filter: blur(10px);
+    }
+
+    .lang-nav {
+      display: inline-flex;
+      gap: 6px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+      padding: 6px;
+      border: 1px solid rgba(29, 107, 87, 0.14);
+      background: rgba(255, 255, 255, 0.72);
+      border-radius: 999px;
+    }
+
+    .lang-button {
+      border: 0;
+      background: transparent;
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 10px 16px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .lang-button.active {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(29, 107, 87, 0.18);
+    }
+
+    .lang-button:focus-visible {
+      outline: 2px solid rgba(29, 107, 87, 0.35);
+      outline-offset: 2px;
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: 16px;
+      font-size: 28px;
+    }
+
+    h3 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    p, ul { margin: 0 0 14px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    .section { padding-top: 10px; }
+    .section[hidden] { display: none; }
+
+    .site-footer {
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-title {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .footer-copy {
+      margin: 0;
+      color: var(--muted);
+      max-width: 44ch;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-self: end;
+      text-align: right;
+    }
+
+    .footer-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-meta {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 640px) {
+      .page { padding: 28px 14px 56px; }
+      .card { padding: 20px; border-radius: 18px; }
+      .site-footer { grid-template-columns: 1fr; }
+      .footer-links { justify-self: start; text-align: left; }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="background-layer" aria-hidden="true"></div>
+  <main class="page">
+    <header class="hero">
+      <div class="eyebrow">Media-AI</div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: July 28, 2026</p>
+    </header>
+
+    <section class="card">
+      <nav class="lang-nav" aria-label="Language navigation">
+        <button class="lang-button active" type="button" data-lang-button="en" aria-pressed="true">English</button>
+        <button class="lang-button" type="button" data-lang-button="zh" aria-pressed="false">中文</button>
+      </nav>
+
+      <section id="en" class="section" lang="en">
+        <p>Media-AI ("the App", "we", "our") is a local media player and on-device AI subtitle application. This Privacy Policy explains what information the App may access, how it is used, and the choices available to you.</p>
+
+        <h3>1. Information you provide or create</h3>
+        <p>Depending on the features you use, Media-AI may store the following information on your device:</p>
+        <ul>
+          <li>Audio and video files you import or copy into the App</li>
+          <li>Microphone recordings you choose to create</li>
+          <li>Generated subtitles, transcripts, translations, timing adjustments, speaker information, and exported subtitle files</li>
+          <li>Transcription task state, processing progress, playback position, media preferences, and App settings</li>
+          <li>Saved WebDAV and SMB connection details, including credentials you provide</li>
+          <li>Podcast feed URLs, subscription snapshots, and episode metadata</li>
+          <li>Temporary audio, downloaded remote media, waveform data, noise-reduction files, thumbnails, and other caches</li>
+          <li>Local quality and diagnostic data related to transcription tasks</li>
+        </ul>
+
+        <h3>2. Device permissions and system capabilities</h3>
+        <p>Media-AI may request access to:</p>
+        <ul>
+          <li><strong>Photos:</strong> to let you select and play videos from your photo library</li>
+          <li><strong>Microphone:</strong> to record audio and create live transcriptions when you start a recording</li>
+          <li><strong>Local network:</strong> to connect to SMB, WebDAV, and other media sources available on your local network</li>
+          <li><strong>Files and security-scoped documents:</strong> to open media you explicitly select through the system file picker or another app</li>
+        </ul>
+        <p>If you deny a permission, the related feature may be unavailable. You can change permissions in system settings.</p>
+
+        <h3>3. On-device AI transcription and audio processing</h3>
+        <p>Media-AI performs Whisper transcription, voice activity detection, optional noise reduction, and speaker processing on your device. The App does not upload your audio, video, or transcript to a Media-AI transcription server.</p>
+
+        <h3>4. Subtitle translation</h3>
+        <p>Subtitle translation uses Apple's system Translation framework. Media-AI does not send subtitle text to its own translation server. The operating system may download language models or process information as necessary to provide Apple's translation service, subject to Apple's terms and privacy practices.</p>
+
+        <h3>5. Network media and third-party sources</h3>
+        <p>When you add or use a WebDAV server, SMB share, podcast feed, remote media URL, or other network source, the App connects to the server or host you selected. Requests may include the address, path, authentication information, and technical network information required to browse, download, or stream content.</p>
+        <p>Saved connection metadata is stored in the App's local storage. Saved passwords are stored in the device Keychain. The operator of a remote server or podcast host may receive information normally associated with a network request, such as your IP address, request time, and requested resource. Their handling of information is governed by their own privacy practices.</p>
+
+        <h3>6. Storage and processing</h3>
+        <p>App-created information is primarily stored within the App's container on your device. Some files you export are stored in a location you choose and are then controlled by you and the selected storage provider.</p>
+        <p>Media-AI does not provide an account system or its own cloud synchronization service.</p>
+
+        <h3>7. Analytics, advertising, and tracking</h3>
+        <p>The current version of Media-AI does not include third-party advertising, cross-app tracking, or third-party analytics services. We do not sell your personal information.</p>
+
+        <h3>8. Data sharing</h3>
+        <p>We do not share your media, recordings, or transcripts with advertisers or data brokers. Information is transmitted only when you choose a feature that requires communication with Apple services or a remote media source you configure, or when disclosure is required by law.</p>
+
+        <h3>9. Data retention and deletion</h3>
+        <p>You can delete local media, recordings, generated subtitles, translations, task records, saved network connections, podcast subscriptions, and app-managed caches through the relevant App screens. Some temporary processing data is normally removed when a task completes or after it expires.</p>
+        <p>Deleting an item in Media-AI does not delete copies you exported or content stored on a remote server. Removing the App generally removes data inside its local container according to the operating system's behavior, but files saved elsewhere remain until you delete them.</p>
+
+        <h3>10. Security</h3>
+        <p>Media-AI uses platform storage protections and stores saved network passwords in the device Keychain. No method of storage or transmission is completely secure. Use trusted networks and secure servers, especially when connecting without encrypted transport.</p>
+
+        <h3>11. Children's privacy</h3>
+        <p>Media-AI is not directed to children under the age required by applicable law for independent consent in their region, and we do not knowingly collect children's personal information through an App-operated service.</p>
+
+        <h3>12. Changes to this policy</h3>
+        <p>We may update this Privacy Policy when the App's features or data practices change. The latest version will show a revised "Last updated" date.</p>
+
+        <h3>13. Contact</h3>
+        <p>For questions about this Privacy Policy, contact:</p>
+        <ul>
+          <li><a class="footer-link" href="mailto:onnt1997@outlook.com?subject=Media-AI%20Privacy%20Policy">onnt1997@outlook.com</a></li>
+        </ul>
+      </section>
+
+      <section id="zh" class="section" lang="zh-CN" hidden>
+        <p>Media-AI（以下简称“本应用”）是一款本地媒体播放器与端侧 AI 字幕应用。本隐私政策说明本应用可能访问哪些信息、如何使用这些信息，以及你可以如何管理相关权限与数据。</p>
+
+        <h3>1. 你提供或创建的信息</h3>
+        <p>根据你所使用的功能，Media-AI 可能在你的设备上保存以下信息：</p>
+        <ul>
+          <li>你导入或复制到本应用的音频与视频文件</li>
+          <li>你主动创建的麦克风录音</li>
+          <li>生成的字幕、转写、翻译、时间调整、说话人信息及导出的字幕文件</li>
+          <li>转写任务状态、处理进度、播放位置、媒体偏好和应用设置</li>
+          <li>你保存的 WebDAV 与 SMB 连接信息，包括你提供的凭据</li>
+          <li>播客 Feed 地址、订阅快照和单集元数据</li>
+          <li>临时音频、下载的远程媒体、波形数据、降噪文件、缩略图及其他缓存</li>
+          <li>与转写任务相关的本地质量观测和诊断数据</li>
+        </ul>
+
+        <h3>2. 设备权限与系统能力</h3>
+        <p>Media-AI 可能请求访问：</p>
+        <ul>
+          <li><strong>照片图库：</strong>用于选择并播放照片图库中的视频</li>
+          <li><strong>麦克风：</strong>用于在你开始录音时录制音频并生成实时转写</li>
+          <li><strong>本地网络：</strong>用于连接局域网内的 SMB、WebDAV 和其他媒体源</li>
+          <li><strong>文件及安全作用域文档：</strong>用于打开你通过系统文件选择器或其他应用明确选择的媒体</li>
+        </ul>
+        <p>如果你拒绝某项权限，对应功能可能无法使用。你可以在系统设置中修改权限。</p>
+
+        <h3>3. 端侧 AI 转写与音频处理</h3>
+        <p>Media-AI 在你的设备上执行 Whisper 转写、人声活动检测、可选降噪和说话人处理。本应用不会将你的音频、视频或转写上传到 Media-AI 自有转写服务器。</p>
+
+        <h3>4. 字幕翻译</h3>
+        <p>字幕翻译使用 Apple 系统 Translation framework。Media-AI 不会将字幕文本发送至自有翻译服务器。操作系统可能会根据 Apple 的条款与隐私实践下载语言模型或处理提供翻译服务所需的信息。</p>
+
+        <h3>5. 网络媒体与第三方来源</h3>
+        <p>当你添加或使用 WebDAV 服务器、SMB 共享、播客 Feed、远程媒体链接或其他网络来源时，本应用会连接至你选择的服务器或主机。请求可能包含浏览、下载或串流所需的地址、路径、身份验证信息和技术性网络信息。</p>
+        <p>已保存的连接元数据存储在本应用的本地空间中，已保存密码存储在设备钥匙串中。远程服务器或播客主机的运营方可能收到网络请求通常包含的信息，例如你的 IP 地址、请求时间和所请求的资源；其信息处理方式受其自身隐私政策约束。</p>
+
+        <h3>6. 存储与处理</h3>
+        <p>本应用创建的信息主要保存在设备上的应用容器中。你导出的部分文件会保存到你选择的位置，之后由你和所选存储服务提供方管理。</p>
+        <p>Media-AI 不提供账户系统或自有云同步服务。</p>
+
+        <h3>7. 分析、广告与跟踪</h3>
+        <p>当前版本的 Media-AI 不包含第三方广告、跨 App 跟踪或第三方分析服务。我们不会出售你的个人信息。</p>
+
+        <h3>8. 数据共享</h3>
+        <p>我们不会将你的媒体、录音或转写分享给广告商或数据经纪商。只有当你主动使用需要与 Apple 服务或你配置的远程媒体源通信的功能，或法律要求披露时，相关信息才会传输。</p>
+
+        <h3>9. 数据保留与删除</h3>
+        <p>你可以通过本应用对应页面删除本地媒体、录音、生成字幕、翻译、任务记录、已保存网络连接、播客订阅和应用管理的缓存。部分临时处理数据通常会在任务完成或过期后移除。</p>
+        <p>在 Media-AI 中删除内容不会删除你已导出的副本或远程服务器上的内容。卸载本应用通常会按照操作系统机制移除其本地容器中的数据，但保存在其他位置的文件仍会保留，直到你主动删除。</p>
+
+        <h3>10. 安全</h3>
+        <p>Media-AI 使用平台提供的存储保护，并将已保存的网络密码存放在设备钥匙串中。任何存储或传输方式都无法保证绝对安全，尤其在未使用加密传输时，请使用可信网络和安全服务器。</p>
+
+        <h3>11. 儿童隐私</h3>
+        <p>Media-AI 并非面向未达到其所在地区独立同意年龄的儿童而设计，我们也不会通过本应用运营的服务主动收集儿童个人信息。</p>
+
+        <h3>12. 政策更新</h3>
+        <p>当本应用功能或数据处理方式发生变化时，我们可能更新本隐私政策。最新版本会显示更新后的“最后更新”日期。</p>
+
+        <h3>13. 联系方式</h3>
+        <p>如对本隐私政策有疑问，请联系：</p>
+        <ul>
+          <li><a class="footer-link" href="mailto:onnt1997@outlook.com?subject=Media-AI%20Privacy%20Policy">onnt1997@outlook.com</a></li>
+        </ul>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-brand">
+          <div class="footer-title">Media-AI</div>
+          <p class="footer-copy">A local media player and on-device AI subtitle tool designed to keep core transcription and audio processing on your device.</p>
+          <div class="footer-meta">Privacy Policy page for App Store listing and public hosting.</div>
+        </div>
+        <div class="footer-links">
+          <a class="footer-link" href="support.html">Support</a>
+          <a class="footer-link" href="mailto:onnt1997@outlook.com">Contact</a>
+          <a class="footer-link" href="#top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;">Back to top</a>
+          <div class="footer-meta">Last updated: 2026-07-28</div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script>
+    const storageKey = "media-ai-privacy-policy-language";
+    const buttons = document.querySelectorAll("[data-lang-button]");
+    const sections = {
+      en: document.getElementById("en"),
+      zh: document.getElementById("zh")
+    };
+
+    function setLanguage(lang) {
+      Object.entries(sections).forEach(([key, section]) => {
+        section.hidden = key !== lang;
+      });
+      buttons.forEach((button) => {
+        const active = button.dataset.langButton === lang;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+      try {
+        window.localStorage.setItem(storageKey, lang);
+      } catch (error) {
+        void error;
+      }
+    }
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => setLanguage(button.dataset.langButton));
+    });
+
+    function detectInitialLanguage() {
+      try {
+        const stored = window.localStorage.getItem(storageKey);
+        if (stored === "en" || stored === "zh") return stored;
+      } catch (error) {
+        void error;
+      }
+      return (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en";
+    }
+
+    setLanguage(detectInitialLanguage());
+  </script>
+</body>
+</html>
